@@ -1,0 +1,92 @@
+# ThinkNova Full-Stack Project Git Ignore Configuration
+
+# ==========================================
+# Backend (Spring Boot / Maven)
+# ==========================================
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.zip
+backend/*.tar.gz
+backend/*.rar
+backend/hs_err_pid*
+backend/replay_pid*
+
+# Maven wrapper folder is usually committed, but let's keep jar files out if any
+# backend/.mvn/wrapper/maven-wrapper.jar
+
+# Log files
+backend/logs/
+*.log
+
+# ==========================================
+# Frontend (React / Vite)
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Editor & IDE Configs
+.idea/
+*.iml
+*.iws
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build files and dependencies
+**/node_modules/
+**/target/
+**/dist/
+
+# Logs
+**/logs/
+*.log
+
+# IDE and temporary files
+.idea/
+.vscode/
+*.timestamp-*.mjs
+@"
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+**/node_modules/
+**/target/
+**/dist/
+
+# Logs
+**/logs/
+*.log
+
+# IDE and temporary files
+.idea/
+.vscode/
+*.timestamp-*.mjs
+"@ | Add-Content .gitignore
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Additional build and dependency folders
+**/node_modules/
+**/target/
+**/dist/
+
+# Temporary files
+*.timestamp-*.mjs
